@@ -1,0 +1,37 @@
+[
+  {
+    "officer_id": 2001,
+    "officer_name": "John Smith",
+    "role": "Border Officer",
+    "region": "Ontario",
+    "last_updated": "2024-01-01T07:30:00"
+  },
+  {
+    "officer_id": 2002,
+    "officer_name": "Sarah Lee",
+    "role": "Supervisor",
+    "region": "Quebec",
+    "last_updated": "2024-01-01T07:40:00"
+  },
+  {
+    "officer_id": 2003,
+    "officer_name": "Michael Brown",
+    "role": "Border Officer",
+    "region": "Ontario",
+    "last_updated": "2024-01-01T07:50:00"
+  },
+  {
+    "officer_id": 2004,
+    "officer_name": "Nina Patel",
+    "role": "Analyst",
+    "region": "British Columbia",
+    "last_updated": "2024-01-01T08:00:00"
+  },
+  {
+    "officer_id": 2005,
+    "officer_name": "Robert Chen",
+    "role": "Border Officer",
+    "region": "Alberta",
+    "last_updated": "2024-01-01T08:10:00"
+  }
+]

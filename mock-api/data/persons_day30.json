@@ -1,0 +1,29 @@
+[
+  {
+    "person_id": 1001,
+    "first_name": "Ahmed",
+    "last_name": "Khan",
+    "address": "55 Queen St, Mississauga, ON",
+    "citizenship": "Pakistan",
+    "date_of_birth": "1985-04-12",
+    "last_updated": "2024-01-30T10:00:00"
+  },
+  {
+    "person_id": 1004,
+    "first_name": "Fatima",
+    "last_name": "Ali",
+    "address": "900 Steeles Ave, Brampton, ON",
+    "citizenship": "Canada",
+    "date_of_birth": "1995-11-05",
+    "last_updated": "2024-01-30T10:10:00"
+  },
+  {
+    "person_id": 1008,
+    "first_name": "Elena",
+    "last_name": "Petrova",
+    "address": "77 Bloor St, Toronto, ON",
+    "citizenship": "Canada",
+    "date_of_birth": "1991-12-30",
+    "last_updated": "2024-01-30T10:20:00"
+  }
+]

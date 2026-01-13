@@ -1,0 +1,35 @@
+[
+  {
+    "case_id": 50001,
+    "person_id": 1001,
+    "officer_id": 2001,
+    "case_type": "Inspection",
+    "case_status": "Open",
+    "opened_date": "2024-01-01",
+    "closed_date": null,
+    "location_id": 3001,
+    "last_updated": "2024-01-01T11:00:00"
+  },
+  {
+    "case_id": 50002,
+    "person_id": 1002,
+    "officer_id": 2003,
+    "case_type": "Investigation",
+    "case_status": "Closed",
+    "opened_date": "2023-12-15",
+    "closed_date": "2024-01-05",
+    "location_id": 3002,
+    "last_updated": "2024-01-05T15:00:00"
+  },
+  {
+    "case_id": 50003,
+    "person_id": 1003,
+    "officer_id": 2005,
+    "case_type": "Inspection",
+    "case_status": "Open",
+    "opened_date": "2024-01-10",
+    "closed_date": null,
+    "location_id": 3003,
+    "last_updated": "2024-01-10T16:00:00"
+  }
+]

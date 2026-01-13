@@ -1,0 +1,92 @@
+[
+  {
+    "person_id": 1001,
+    "first_name": "Ahmed",
+    "last_name": "Khan",
+    "address": "12 Main St, Toronto, ON",
+    "citizenship": "Pakistan",
+    "date_of_birth": "1985-04-12",
+    "last_updated": "2024-01-01T08:10:00"
+  },
+  {
+    "person_id": 1002,
+    "first_name": "Maria",
+    "last_name": "Lopez",
+    "address": "88 King St, Ottawa, ON",
+    "citizenship": "Mexico",
+    "date_of_birth": "1990-09-20",
+    "last_updated": "2024-01-01T08:20:00"
+  },
+  {
+    "person_id": 1003,
+    "first_name": "Wei",
+    "last_name": "Zhang",
+    "address": "101 Bay St, Toronto, ON",
+    "citizenship": "China",
+    "date_of_birth": "1978-02-14",
+    "last_updated": "2024-01-01T08:30:00"
+  },
+  {
+    "person_id": 1004,
+    "first_name": "Fatima",
+    "last_name": "Ali",
+    "address": "55 Queen St, Mississauga, ON",
+    "citizenship": "Canada",
+    "date_of_birth": "1995-11-05",
+    "last_updated": "2024-01-01T08:40:00"
+  },
+  {
+    "person_id": 1005,
+    "first_name": "John",
+    "last_name": "Miller",
+    "address": "230 Rideau St, Ottawa, ON",
+    "citizenship": "USA",
+    "date_of_birth": "1982-06-18",
+    "last_updated": "2024-01-01T08:50:00"
+  },
+  {
+    "person_id": 1006,
+    "first_name": "Sofia",
+    "last_name": "Garcia",
+    "address": "19 Yonge St, Toronto, ON",
+    "citizenship": "Spain",
+    "date_of_birth": "1993-03-02",
+    "last_updated": "2024-01-01T09:00:00"
+  },
+  {
+    "person_id": 1007,
+    "first_name": "Omar",
+    "last_name": "Hassan",
+    "address": "402 Dundas St, London, ON",
+    "citizenship": "Egypt",
+    "date_of_birth": "1987-07-21",
+    "last_updated": "2024-01-01T09:10:00"
+  },
+  {
+    "person_id": 1008,
+    "first_name": "Elena",
+    "last_name": "Petrova",
+    "address": "77 Bloor St, Toronto, ON",
+    "citizenship": "Russia",
+    "date_of_birth": "1991-12-30",
+    "last_updated": "2024-01-01T09:20:00"
+  },
+  {
+    "person_id": 1009,
+    "first_name": "Carlos",
+    "last_name": "Diaz",
+    "address": "310 King St, Hamilton, ON",
+    "citizenship": "Colombia",
+    "date_of_birth": "1980-08-09",
+    "last_updated": "2024-01-01T09:30:00"
+  },
+  {
+    "person_id": 1010,
+    "first_name": "Aisha",
+    "last_name": "Rahman",
+    "address": "88 Lakeshore Rd, Oakville, ON",
+    "citizenship": "Bangladesh",
+    "date_of_birth": "1996-01-15",
+    "last_updated": "2024-01-01T09:40:00"
+  }
+]
